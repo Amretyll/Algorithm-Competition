@@ -1,0 +1,25 @@
+# 编译生成文件
+*.exe
+*.out
+*.o
+*.obj
+# 临时文件
+*.tmp
+*.log
+# VS Code
+.vscode/
+# CLion
+.idea/
+cmake-build-*/
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# 测试输入输出文件
+input.txt
+output.txt
+in.txt
+out.txt
+# 可执行文件
+a.out
+main
